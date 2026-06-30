@@ -1,0 +1,257 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+    font-family: "Plus Jakarta Sans", sans-serif, system-ui;
+    font-optical-sizing: auto;
+    font-size: 16px;
+}
+
+body {
+    background-color: #fbfbfb;
+}
+
+/* font classes */
+
+.inter {
+    font-family: "Inter", sans-serif, system-ui;
+    font-optical-sizing: auto;
+}
+
+.jakarta-sans {
+    font-family: "Plus Jakarta Sans", sans-serif, system-ui;
+    font-optical-sizing: auto;
+}
+
+.jakarta-sans-italic {
+    font-family: "Plus Jakarta Sans", sans-serif, system-ui;
+    font-style: italic;
+    font-optical-sizing: auto;
+}
+
+.jakarta-sans-bold {
+    font-family: "Plus Jakarta Sans", sans-serif, system-ui;
+    font-weight: 700;
+    font-optical-sizing: auto;
+}
+
+.jakarta-sans-extrabold {
+    font-family: "Plus Jakarta Sans", sans-serif, system-ui;
+    font-weight: 900;
+    font-optical-sizing: auto;
+}
+
+.hero {
+    padding: 3rem 2rem;
+    padding-top: 30vh;
+    min-height: 100vh;
+    justify-content: center; /* Vertical */
+    align-items: center;     /* Horizontal */
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 20vh;
+        min-height: 80vh;
+    }
+}
+
+/* color classes */
+
+.purple {
+    color: #241941;
+}
+
+.orange-soda {
+    color: #eb5a3c
+}
+
+/* headline and subheadline classes */
+
+.headline {
+    font-size: 4rem;
+}
+
+.subheadline {
+    font-size: 1.5rem;
+}
+
+/* contact section */
+
+.contact-container {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/* pill buttons */
+
+.pill {
+    border-radius: 50px;
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.pill-orange {
+    background-color: #eb5a3c;
+}
+
+.pill-purple {
+    background-color: #241941;
+}
+
+.pill a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* about section */
+
+.description {
+    background-color: #37152E;
+    color: #fbfbfb;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.description h1 {
+    font-size: 3.5rem;
+    margin: 0.5rem 0;
+}
+
+.description .jakarta-sans-bold {
+    color: #DEAFE1;
+}
+
+.split-display-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    align-items: start;
+}
+
+.split-display-container > h1 {
+    grid-column: 1 / -1;
+}
+
+.story-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+    .split-display-container {
+        grid-template-columns: 1fr;
+    }
+
+    .split-display-container > h1 {
+        grid-column: 1;
+    }
+}
+
+/* stat container */
+
+.stat-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 0;
+}
+
+.stat-card {
+    text-align: center;
+    border-radius: 10px;
+}
+
+.stat-card h2 {
+    font-size: 2rem;
+    margin: 0.5rem 0;
+}
+
+.stat-card p {
+    opacity: 0.6;
+}
+
+/* service section */
+
+.services {
+    background-color:#eb5a3c;
+    color: #fbfbfb;
+    padding: 3rem 2rem;
+    min-height: 22rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.services h1 {
+    font-size: 3.5rem;
+    margin: 0.5rem 0;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    align-items: stretch;
+    margin-top: 2rem;
+}
+
+.service-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, 0.16);
+    box-shadow: 0 12px 30px rgba(36, 25, 65, 0.15);
+}
+
+.service-card-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.service-card-header i {
+    font-size: 1.25rem;
+}
+
+.service-card p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+footer {
+    background-color: #241941;
+    color: #fbfbfb;
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-container a {
+  color: inherit;
+  font-size: 2rem;
+}
+
+@media (max-width: 768px) {
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 1.25rem;
+    }
+}
+
+
