@@ -6,12 +6,13 @@ html, body {
 html {
     font-family: "Plus Jakarta Sans", sans-serif, system-ui;
     font-optical-sizing: auto;
-    font-size: 16px;
+    font-size: 14px;
 }
 
 body {
     background-color: #fbfbfb;
 }
+
 
 /* font classes */
 
@@ -117,15 +118,7 @@ body {
 .description {
     background-color: #37152E;
     color: #fbfbfb;
-    padding: 3rem 2rem;
-    display: flex;
-    flex-direction: column;
     justify-content: center;
-}
-
-.description h1 {
-    font-size: 3.5rem;
-    margin: 0.5rem 0;
 }
 
 .description .jakarta-sans-bold {
@@ -187,16 +180,8 @@ body {
 .services {
     background-color:#eb5a3c;
     color: #fbfbfb;
-    padding: 3rem 2rem;
     min-height: 22rem;
-    display: flex;
-    flex-direction: column;
     justify-content: center;
-}
-
-.services h1 {
-    font-size: 3.5rem;
-    margin: 0.5rem 0;
 }
 
 .service-container {
@@ -232,20 +217,26 @@ body {
     line-height: 1.6;
 }
 
+.section-padding {
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+}
+
 /* illustration section */
 
 .illustration {
     background-color: #fbfbfb;
     color: #37152E;
-    padding: 3rem 2rem;
-    display: flex;
-    flex-direction: column;
     justify-content: center;
 }  
 
-.illustration h1 {
-    font-size: 3.5rem;
+/* graphic design section */
+
+.section-header {
+    font-size: 2rem;
     margin: 0.5rem 0;
+    line-height: 1.2;
 }
 
 /* footer section */
