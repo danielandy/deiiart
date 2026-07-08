@@ -10,7 +10,7 @@ Originally from [deiiart.carrd.co](https://deiiart.carrd.co/), offering fan illu
 
 Currently running in Cloudflare workers. For testing, please visit this URL, since we haven't buy a domain yet.
 
-`https://deiiart-website.danielandy950-00f.workers.dev/`
+`https://deiiart.pages.dev/`
 
 # Known Issues
 
